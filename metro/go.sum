@@ -1,0 +1,4 @@
+github.com/youngzhu/go2chinese v0.0.0-20231016102312-b419cc4c7cb7 h1:S2hot6xKH0xo6XHVRBkVYotKOIyAiTlL4H+ESCE//hE=
+github.com/youngzhu/go2chinese v0.0.0-20231016102312-b419cc4c7cb7/go.mod h1:OKBVkzfmeILKS1Y4YXfpqB+DK2lLquoHOmTjSi97kNg=
+github.com/youngzhu/godate v0.9.1 h1:uTe/941Uy09N+9HDnnsTzl5AkRjnadwuf4RfKdeHeuM=
+github.com/youngzhu/godate v0.9.1/go.mod h1:lI0NrBB4zGGwtY0E7mTltbs24JnT4JHiuiWzcRnovYw=
