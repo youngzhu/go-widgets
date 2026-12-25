@@ -6,7 +6,7 @@ import (
 )
 
 const (
-	unitCost = 6.0 // 单价
+	unitCost = 10.0 // 单价
 )
 
 type TimedTicket struct {
